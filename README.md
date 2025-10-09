@@ -1,3 +1,6 @@
+# Deployed using netify
+click here to view the project output: https://re-siase-first-deployment.netlify.app/
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
